@@ -1,0 +1,7 @@
+= moo wiki
+
+Mojo Moo is a big toolkit for creating comics in Krita 5.
+
+
+
+

@@ -34,13 +34,13 @@ It is convenient if you just happen to like the aesthetic of drawing with blue l
 
 ### Comedy Prop
 
-![image](https://github.com/ink-cow/moo/assets/97487016/1aa4819d-67f7-4d7c-85d5-a47b8d0cc0e5)
-
 A big unruly line for a child-like effect. Yes, I really have had a big pencil like this before.
+
+![image](https://github.com/ink-cow/moo/assets/97487016/1aa4819d-67f7-4d7c-85d5-a47b8d0cc0e5)
 
 ### Crayon
 
-Crayon and grease pencil are a bit alike, it's all about that unique texture.
+A waxy texture. Be sure to use bright colors!
 
 ![image](https://github.com/ink-cow/moo/assets/97487016/e03dceb8-2646-48a7-a6f1-3dcba762c142)
 

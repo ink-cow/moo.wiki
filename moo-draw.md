@@ -58,13 +58,15 @@ For working with layout and overall design. Force yourself to block out the big 
 
 ### Lead Pencil
 
-Emulating a typical pencil. Switch to erase mode for light erasures.
+Emulating a typical pencil. Switch to erase mode for light erasure, carefully building to heavy erasure.
 
 > ![image](https://github.com/ink-cow/moo/assets/97487016/c9324d32-4f06-4e3a-bd0e-6a6622f1c17e)
 >
 > Drawing and detail, to show the line texture.
 
 ### Mechapencil
+
+Obedient pencil line.
 
 ![image](https://github.com/ink-cow/moo/assets/97487016/f85e7a81-a47f-4650-9b7f-fdde59e71021)
 

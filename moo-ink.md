@@ -2,6 +2,8 @@
 
 ## Overview
 
+![image](https://github.com/ink-cow/moo/assets/97487016/a002d57e-bbc2-4e4a-9aa2-9e9a92f77fdc)
+
 ## The presets
 
 ### Automatic

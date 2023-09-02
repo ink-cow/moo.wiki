@@ -113,3 +113,7 @@ A little wet.
 > 2. Continue to apply pressure to increase the mass
 > 3. With less pressure, fan outwards
 > 4. Introduce more colors, if desired
+>
+> ![image](https://github.com/ink-cow/moo/assets/97487016/194f760d-3da6-42d0-a711-043df587c3e4)
+>
+> Or do the same in reverse.

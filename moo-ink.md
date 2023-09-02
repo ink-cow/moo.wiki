@@ -1,0 +1,56 @@
+# Moo Ink
+
+## Overview
+
+## The presets
+
+### Automatic
+
+Line width varies automatically, which allows you to add some expression to your cartoon even if you're asleep.
+
+![image](https://github.com/ink-cow/moo/assets/97487016/acff29af-d900-419f-8f8d-f488244f1ff7)
+
+The first head here was drawn entirely with a mouse, while the second was done conventionally with the stylus. Manually changed the line width in both for thinner lines.
+
+### Bamboo
+
+* Bamboo
+* Bamboo Dark
+* Bamboo Light
+* Bamboo Thin
+
+### Bristle
+
+* Bristle
+* Bristle Dry
+* Bristle Fine
+* Bristle Split
+
+### Comb
+
+* Comb
+* Big Comb
+* Little Comb
+* Wide Comb
+
+### Egghead
+
+### Ghostwhite
+
+### Pulp
+
+* Pulp
+* Pulp Fat
+* Pulp Monster
+* Pulp Tamed
+
+### Washline
+
+### Liner
+
+* Liner
+* Artpen
+* Felt tip
+* Fiver
+* Threefer
+* Twofer

@@ -12,6 +12,10 @@ As much as possible, the presets emulate IRL art tools. However, it is important
 
 For example, the hardest edged brush is the expressive Pulp. The Zipper brush (which allows you to paint halftone directly on your art) is also geared to be as free of grayscale as possible. To eliminate grayscale altogether, we include the Desaturate brush.
 
+Many of the brushes are not simply dots to maneuver around the page, but draggable shapes to emulate dragging a tool across paper.
+
+![image](https://github.com/ink-cow/moo/assets/97487016/aba0e554-2748-4bc7-9793-9fd6aeaa4fcb)
+
 Also included, a variety presets for special effects and hand lettering.
 
 ![image](https://github.com/ink-cow/moo/assets/97487016/23ac6a80-230b-4ff8-a1a2-8aacead51846)

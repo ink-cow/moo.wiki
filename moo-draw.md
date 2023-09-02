@@ -34,9 +34,9 @@ It is convenient if you just happen to like the aesthetic of drawing with blue l
 
 ### Comedy Prop
 
-A big unruly line for a child-like effect. Yes, I really have had a big pencil like this before.
-
 ![image](https://github.com/ink-cow/moo/assets/97487016/1aa4819d-67f7-4d7c-85d5-a47b8d0cc0e5)
+
+A big unruly line for a child-like effect. Yes, I really have had a big pencil like this before.
 
 ### Crayon
 
@@ -66,22 +66,50 @@ Emulating a typical pencil. Switch to erase mode for light erasures.
 
 ### Mechapencil
 
+![image](https://github.com/ink-cow/moo/assets/97487016/f85e7a81-a47f-4650-9b7f-fdde59e71021)
 
 ### Obliterator
 
-The Obliterator is like a great big rag you can use to wipe lots of art away at once. An alternative to the far more destructive habit of hitting *delete* and nuking the entire layer.
+The Obliterator is like a great big rag for BIG mistakes. An alternative to the far more destructive habit of hitting *delete* and nuking the entire layer.
+
+> ![image](https://github.com/ink-cow/moo/assets/97487016/83c64f94-70fb-4bf1-95c3-5a54985b5316)
+>
+> That dress is so 16th century! Let's get her something new from H&M.
 
 ### Oknife
 
-Trace your stylus around areas to trim.
+Trace your stylus around areas to trim (on a separate layer, of course). Alternatively, simply set the hard-edged Obliterator to a more practical size.
+
+![image](https://github.com/ink-cow/moo/assets/97487016/dd2ca9d8-d2ed-451f-9652-95c3609a948b)
 
 ### Oneraser
 
 One eraser to rule them all! Try setting this to the eraser end of your stylus, as it's designed to be multifunctional. Use it lightly for large, soft erasures, and apply pressure for small, harder-edged erasures.
 
-![image](https://github.com/ink-cow/moo/assets/97487016/2f680c29-c510-4e36-8a9c-e1363b084592)
+Pronounce it *one-racer*.
 
+![image](https://github.com/ink-cow/moo/assets/97487016/2f680c29-c510-4e36-8a9c-e1363b084592)
 
 ### Quicksilver
 
+A fluid pencil line.
+
+![image](https://github.com/ink-cow/moo/assets/97487016/3717514d-7188-415c-ae8a-5c9ba192df80)
+
 ### Watercolor Pencil
+
+A little wet.
+
+![image](https://github.com/ink-cow/moo/assets/97487016/67255532-229d-4e3e-86c7-375f35591058)
+
+> ![image](https://github.com/ink-cow/moo/assets/97487016/2696c3f8-f948-42b9-ac3c-e58c131dbcb4)
+>
+> *Here combined with a lead pencil line.*
+
+> ![image](https://github.com/ink-cow/moo/assets/97487016/26e1322c-7362-4282-986d-9dd14b25f42f)
+>
+> *For a hard edge:*
+> 1. Apply pressure and draw a line
+> 2. Continue to apply pressure to increase the mass
+> 3. With less pressure, fan outwards
+> 4. Introduce more colors, if desired

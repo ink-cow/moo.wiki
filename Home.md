@@ -26,12 +26,16 @@ An extensive library of flat zip-style halftone integrates with the Zipper brush
 
 The wiki includes details on the presets, ideas for use, and even suggests alternative methods.
 
+## Free to use
 
+I made this as big and complete a toolkit as I could manage. It was a lot of work to put the set together, and it seems like it's been an even bigger struggle to get it set up properly where people can access it and the notes on usage. I'm relieved to find GitHub has a wiki system, as I have tried putting together different websites and blogs, and it just never worked out.
 
+This set is so big that it probably will never be directly updated, but rather I intend to occasionally issue supplemental tools.
 
+My motives for making this free are personal. I didn't make this kit for "the community". I made it for anyone who could use a hand.
 
+When I was a kid, I mostly drew on the floor. When I worked a grinding warehouse job, I had a mattress and a TV in a little apartment. When I drew a webcomic for a few years, I gained a fairly respectable following but couldn't really find a consistent way to make money at it, so I was often short of art supplies, even paper to draw on. Then, sparing details, my life crashed.
 
+That's why these tools are free: somewhere along the way, it helps if someone says, I believe in you, here's what you need. I don't care who you are, your politics, your nationality, nothing. If these tools can help you, I want you to have them. People with the resources you don't have will chortle "a poor artist blames his tools". Screw them. You need the tools.
 
-
-
-
+I'm not even asking for you to "pay it forward" or help end world peace. Just take the tools and do the best you can.

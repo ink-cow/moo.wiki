@@ -38,4 +38,4 @@ When I was a kid, I mostly drew on the floor. When I worked a grinding warehouse
 
 That's why these tools are free: somewhere along the way, it helps if someone says, I believe in you, here's what you need. I don't care who you are, your politics, your nationality, nothing. If these tools can help you, I want you to have them. People with the resources you don't have will chortle "a poor artist blames his tools". Screw them. You need the tools.
 
-I'm not even asking for you to "pay it forward" or help end world peace. Just take the tools and do the best you can.
+I'm not even asking for you to "pay it forward" or help bring about world peace. Just take the tools and do the best you can.

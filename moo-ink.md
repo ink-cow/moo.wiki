@@ -32,6 +32,10 @@ A semi-blocky line. This perhaps would have been better classified under [Moo Le
 * Bristle Fine
 * Bristle Split
 
+<video controls>
+<source src="https://github.com/ink-cow/moo/assets/97487016/b30d97a7-4f2c-4a0b-ab15-d65eaca8d666" type="video/mp4">
+</video>
+
 ### Comb
 
 * Comb

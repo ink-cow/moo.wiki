@@ -23,8 +23,6 @@ The first head here was drawn entirely with a mouse, while the second was done c
 
 A semi-blocky line. This perhaps would have been better classified under [Moo Lettering](https://github.com/ink-cow/moo/wiki/moo-lettering), but it is equally useful for drawings.
 
-![image](https://github.com/ink-cow/moo/assets/97487016/4e39d8ef-7fde-4959-9371-53becb3a46b1)
-
 ### Bristle
 
 * Bristle

@@ -100,12 +100,6 @@ A fluid pencil line.
 
 ### Watercolor Pencil
 
-<!-- blank line -->
-<figure class="video_container">
-  <iframe src="https://www.youtube.com/embed/lq08qJ_tAgw" frameborder="0" allowfullscreen="true"> </iframe>
-</figure>
-<!-- blank line -->
-
 A little wet.
 
 ![image](https://github.com/ink-cow/moo/assets/97487016/67255532-229d-4e3e-86c7-375f35591058)

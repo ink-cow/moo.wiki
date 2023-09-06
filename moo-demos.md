@@ -1,4 +1,4 @@
-# Click for demos on YouTube
+# Demos on YouTube
 
 ## Watercolor pencil
 

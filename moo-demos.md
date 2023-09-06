@@ -1,4 +1,4 @@
-# Demos
+# Video Demos
 
 Clicking on a display takes you to YouTube.
 

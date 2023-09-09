@@ -6,7 +6,6 @@
 
 ![image](https://github.com/ink-cow/moo/assets/97487016/4c20db3f-e67f-4880-8036-58a06cbbe14b)
 
-
 ## The presets
 
 ### Bitmap
@@ -34,7 +33,7 @@ The Gutter Cutter works with Krita's *layer style*.
 
 Begin with selecting the outer region of your page. For purpose of demonstration, we'll just select the "live" section, the bare minimum. Create a new layer and fill the selection with white. Deselect and (if you like) set the layer to transparent. You won't need to see this anymore.
 
-![image](https://github.com/ink-cow/moo/assets/97487016/b9fe2414-b828-4da3-b144-5593d09fe2c6)![image](https://github.com/ink-cow/moo/assets/97487016/015b0280-4018-4a56-a047-ce3c845b89fa)
+![image](https://github.com/ink-cow/moo/assets/97487016/1468861e-3178-455f-82ce-952995cdfc74)
 
 From the menu, go to layer>layer style. Select "stroke" and configure the details. Set opacity to 100%, and the width of you choosing. You need to remember the width so your other pages will be consistent, or save the details to a file.
 
@@ -42,13 +41,13 @@ From the menu, go to layer>layer style. Select "stroke" and configure the detail
 
 This will create a border around your white fill area. Now you can select the Gutter Cutter and slice gutters. Use the line tool for straight gutters, and hold shift for perfect angles. It is also possible to hand-draw gutters for special effects, or use assistants to prepare smooth lines to follow.
 
-![image](https://github.com/ink-cow/moo/assets/97487016/d5f7b156-a746-43d3-a490-aebce395e867)![image](https://github.com/ink-cow/moo/assets/97487016/83233a37-faac-4f9b-bd39-3afd9f934b64)
+![image](https://github.com/ink-cow/moo/assets/97487016/2862ae28-368e-4ffc-91a9-67c15ef741c0)
 
 Use the shape tools to create insets; select areas to avoid cutting into protected areas. Be sure to set the geometry options of the shape tools correctly: in the tool options docker, set fill to *not filled*; set outline to *brush*.
 
 To expand panels to the bleed level, select the area to expand and fill with white (switch to a previous tool, as the Gutter Cutter is an eraser tool and will cause the fill tool to erase instead of fill).
 
-![image](https://github.com/ink-cow/moo/assets/97487016/e6f16c1e-d1e5-4ea2-9c5e-6c02526e35e8)![image](https://github.com/ink-cow/moo/assets/97487016/7694296e-f710-479f-9a25-745882d1b442)
+![image](https://github.com/ink-cow/moo/assets/97487016/5c6ecef0-d65a-4e78-83f1-8271188e8b29)
 
 Some settings you may want to adjust: first, you may simply adjust the overall size, of course.
 
@@ -64,7 +63,7 @@ Gutter Narrow/Wide is a different method. Use the rectangle tool (no fill) to dr
 
 Use the fill tool to fill white *outside* the box. Then use Gutter Wide and Gutter Narrow with the line tool, as before.
 
-![image](https://github.com/ink-cow/moo/assets/97487016/5d663d41-3d3b-48fb-9cd3-13603c4a63d5)![image](https://github.com/ink-cow/moo/assets/97487016/fdd0c4b7-363a-4082-9d4c-3164bd80ed82)
+![image](https://github.com/ink-cow/moo/assets/97487016/cc22352e-41d1-40c4-a653-a69523db0054)
 
 Serious limitations: first, you will have to adjust the size of the gutter you prefer. Then you'll have to find the width of the resulting line, to match the line of the initial box.
 

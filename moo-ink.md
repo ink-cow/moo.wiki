@@ -56,6 +56,15 @@ Egghead has an egg-shaped brush tip that follows the direction of your ink line.
 
 ### Ghostwhite
 
+This is a special utility brush that perhaps would have been better categorized as one of the [studio](https://github.com/ink-cow/moo/wiki/moo-studio) tools.
+
+It is for whiting out content *below* the current layer. In this example, the current layer is the pencilled word balloon, above the layer with the blue line drawing. Paint Ghostwhite directly on the balloon to obscure everything below.
+
+The advantage over sandwiching in an additional layer is that you can more easily move and edit elements of the top layer.
+
+![image](https://github.com/ink-cow/moo/assets/97487016/f46a0d72-8f39-4533-9e23-a1bb83d01b66)
+
+
 ### Pulp
 
 * Pulp

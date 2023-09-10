@@ -29,7 +29,7 @@ Here are some different schemes for creating panels and gutters. Consider all of
 
 The Gutter Cutter works with Krita's *layer style*.
 
-Begin with selecting the outer region of your page. For purpose of demonstration, we'll just select the "live" section, the bare minimum. Create a new layer and fill the selection with white. Deselect and (if you like) set the layer to transparent. You won't need to see this anymore.
+Begin with selecting the outer region of your page. For purpose of demonstration, we'll just select the "live" section, the bare minimum. Create a new layer and fill the selection with white. Deselect and (if you like) set the layer to multiply, to make it transparent. You won't need to see this anymore.
 
 ![image](https://github.com/ink-cow/moo/assets/97487016/1468861e-3178-455f-82ce-952995cdfc74)
 

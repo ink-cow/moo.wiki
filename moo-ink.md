@@ -30,9 +30,14 @@ A semi-blocky line. This perhaps would have been better classified under [Moo Le
 * Bristle Fine
 * Bristle Split
 
-<video controls>
-<source src="https://github.com/ink-cow/moo/assets/97487016/b30d97a7-4f2c-4a0b-ab15-d65eaca8d666" type="video/mp4">
-</video>
+These Bristle brushes take advantage of Krita's bristle engine to emulate strokes that can get hairy.
+
+![bristle-001](https://github.com/ink-cow/moo/assets/97487016/384a81c0-13f7-4009-a7b9-b823498fd1b2)
+
+Artists who use this brush IRL know that it's all about control.
+
+![image](https://github.com/ink-cow/moo/assets/97487016/26792a48-eadb-4667-81fb-8caac9e7c40e)
+
 
 ### Comb
 
@@ -41,7 +46,13 @@ A semi-blocky line. This perhaps would have been better classified under [Moo Le
 * Little Comb
 * Wide Comb
 
+![combs](https://github.com/ink-cow/moo/assets/97487016/713b9bbf-91d9-430f-b282-f90190c7c5eb)
+
 ### Egghead
+
+![image](https://github.com/ink-cow/moo/assets/97487016/d73dbc5d-3600-44c3-b765-1b738c8df746)
+
+Egghead has an egg-shaped brush tip that follows the direction of your ink line.
 
 ### Ghostwhite
 

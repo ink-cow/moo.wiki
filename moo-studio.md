@@ -25,9 +25,7 @@ Maybe should have been called Debrighten. It simply eliminates all true bright c
 
 Here are some different schemes for creating panels and gutters. Consider all of this experimental, and use at your own risk. You might prefer to use Krita's vector tools (we'll have notes on doing it that way presently).
 
-* Gutter Cutter
-* Gutter Narrow
-* Gutter Wide
+#### Preparing the page
 
 The Gutter Cutter works with Krita's *layer style*.
 
@@ -35,11 +33,17 @@ Begin with selecting the outer region of your page. For purpose of demonstration
 
 ![image](https://github.com/ink-cow/moo/assets/97487016/1468861e-3178-455f-82ce-952995cdfc74)
 
-From the menu, go to layer>layer style. Select "stroke" and configure the details. Set opacity to 100%, and the width of your choosing. You need to remember the width so your other pages will be consistent, or save the details to a file.
+From the menu, go to layer>layer style. Select "stroke" and configure the details. Set opacity to 100%, and the width of your choosing. This will create a border around your white fill area.
+
+You need to remember the width of your stroke so your other pages will be consistent, or save the details to a file.
 
 ![image](https://github.com/ink-cow/moo/assets/97487016/7d807736-38d4-4698-9ff1-6be383e3a7ab)
 
-This will create a border around your white fill area. Now you can select the Gutter Cutter and slice gutters. Use the line tool for straight gutters, and hold shift for perfect angles. It is also possible to hand-draw gutters for special effects, or use assistants to prepare smooth lines to follow.
+#### Cutting
+
+ Now you can select the Gutter Cutter and slice gutters. Use the line tool for straight gutters, and hold shift for perfect angles. It is also possible to hand-draw gutters for special effects, or use assistants to prepare smooth lines to follow.
+
+Note that in the following example, the layer is set to multiply, so the central white block is transparent but the resulting stroke is visible.
 
 ![image](https://github.com/ink-cow/moo/assets/97487016/2862ae28-368e-4ffc-91a9-67c15ef741c0)
 
@@ -58,6 +62,16 @@ But note that the horizontal strokes are thicker than the vertical ones. This is
 Perhaps most important, to be honest, is that the Gutter Cutter is hard-edged by default. I may have gone overboard with my philosophy of avoiding grayscale. If you want a smoother output (especially when drawing angled and shaped borders), click on *anti-alias*.
 
 ![image](https://github.com/ink-cow/moo/assets/97487016/45036985-c7f0-4002-939f-c6cf03a2195e)
+
+#### Revising
+
+One possible drawback to this method is that the *layer style* might weigh down your file. Once you are done configuring your panels, flatten the layer.
+
+It's still possible to edit the panels after that. Just eliminate the black line (leaving the white blocks) and invoke *layer style>stroke* once again. More than one way to quickly eliminate the black line: click on the line with the *similar color selection tool* and hit delete; or use the *color to alpha* filter, and drag the color to black from the default white.
+
+Then invoke *layer style>stroke* once again and you're free to edit. When finished, flatten the layer again.
+
+### Gutter Narrow/Wide
 
 Gutter Narrow/Wide is a different method. Use the rectangle tool (no fill) to draw an outline around your entire page.
 

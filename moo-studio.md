@@ -35,7 +35,7 @@ Begin with selecting the outer region of your page. For purpose of demonstration
 
 ![image](https://github.com/ink-cow/moo/assets/97487016/1468861e-3178-455f-82ce-952995cdfc74)
 
-From the menu, go to layer>layer style. Select "stroke" and configure the details. Set opacity to 100%, and the width of you choosing. You need to remember the width so your other pages will be consistent, or save the details to a file.
+From the menu, go to layer>layer style. Select "stroke" and configure the details. Set opacity to 100%, and the width of your choosing. You need to remember the width so your other pages will be consistent, or save the details to a file.
 
 ![image](https://github.com/ink-cow/moo/assets/97487016/7d807736-38d4-4698-9ff1-6be383e3a7ab)
 
@@ -65,7 +65,7 @@ Use the fill tool to fill white *outside* the box. Then use Gutter Wide and Gutt
 
 ![image](https://github.com/ink-cow/moo/assets/97487016/cc22352e-41d1-40c4-a653-a69523db0054)
 
-Serious limitations: first, you will have to adjust the size of the gutter you prefer. Then you'll have to find the width of the resulting line, to match the line of the initial box.
+Serious limitations: **Many.** First, you will have to adjust the size of the gutter you prefer. Then you'll have to find the width of the resulting line, to match the line of the initial box. The border lines can't be adjusted independently, they're hard coded into the brush.
 
 Also, you can't cut back in to expand the panels.
 
